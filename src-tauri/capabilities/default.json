@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Corex-Aria-VD main window permissions",
+  "windows": ["main"],
+  "permissions": ["core:default", "opener:default"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "corex-aria-vd",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Corex-Aria-VD desktop application built with Tauri and Rust",
+  "author": "Corex Institut",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.0"
+  }
+}

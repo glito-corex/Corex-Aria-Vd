@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Corex-Aria-VD main window permissions","local":true,"windows":["main"],"permissions":["core:default","opener:default"]}}
